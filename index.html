@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="head">
+        <div class="logo">Portfolio</div>
+        <nav class="nav-menu">
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#download">Resume and CV</a>
+        </nav>
+        <div class="actions">
+            <div class="hamburger" id="hamburger">☰</div>
+        </div>
+    </header>
+
+    <section id="about">
+        <div class="content about-container">
+            <div class="about-image">
+                <img src="adam.png" alt="My Photo">
+            </div>
+            
+            <div class="about-text">
+                <h2>About me</h2>
+                <p>Hi! I'm Adam, a web developer and IT enthusiast. I'm fairly new to the field and don’t have a lot of experience yet, but I’ve already completed a few projects. I consider myself a hard-working and responsible person who always strives to get things done on time.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="content">
+            <div class="grid">
+                <div class="card">
+                    <h1>A blood pressure tracker.</h1>
+                    <p>A clean and simple web application for tracking your blood measurements, including blood pressure and heart rate. Designed with functionality in mind, it focuses on what really matters—no unnecessary features, just a straightforward, efficient tool for keeping your health data organized.</p>
+                    <a href="https://adamosqwa.github.io/blood_pressure_tracker/">Here you can see it!</a>
+                </div>
+                <div class="card">
+                    <h1>And... That's all. But more coming soon!</h1>
+                    <p>This project is WIP</p>
+                </div>
+                <div class="card">
+                    <h1>WIP</h1>
+                    <p>Just think about it as a placeholder for now</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="download">
+        <div class="content">
+            <h2>My CV and Resume. Also links to my socials</h2>
+            <ul>
+                <li class="li"><a href="cv.pdf" target="_blank" class="btn">📄 My CV</a></li>
+                <li class="li"><a href="https://github.com/adamosqwa" target="_blank" class="btn">💻My Github</a></li>
+            </ul>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>© 2025 Adam Głowski – Portfolio</p>
+    </footer>
+
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.querySelector('.nav-menu');
+
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('show');
+        });
+    </script>
+</body>
+</html>
